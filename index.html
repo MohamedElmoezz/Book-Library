@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/book-open-solid.svg">
+
+
+    <link rel="stylesheet" href="./fontawesome-free-6.7.2-web/css/all.css">
+
+</head>
+<body >
+    <div class="container">
+
+        <h1>Book Library</h1>
+        <div id="page_1">
+            <i class="fa-solid fa-book-open" style="color: rgb(141, 110, 25);"></i>
+                        <span>How Many Books ?</span>
+
+            <input id="bookNoInput" type="text" placeholder="Enter Books Nos.">
+            
+            <input id="submitInput" type="submit" value="OK">
+            <div id="invalidNoOfBooks"></div>
+    
+        </div>
+
+
+        <div id="page_2">
+            <div>Book's Name</div>
+            <input id="bookName" type="text" placeholder="Enter Book Name">
+            <div id="invalidBookName"></div>
+
+            <div>Prices</div>
+            <input id="price" type="text" placeholder="Book price.....">
+            <div id="invalidPrice"></div>
+
+            <div>Author Name</div>
+            <input id="authorName" type="text" placeholder="Enter Author Name">
+            <div id="invalidAuthorName"></div>
+
+            <div>Author E-mail</div>
+            <input id="authorEmail" type="text" placeholder="Enter Author E-mail">
+            <div id="invalidEmail"></div>
+            
+            <br><br>
+            <input id="addBook" type="submit" value="Add Book">
+            <div id="inputAdded"></div>
+        </div>
+
+        <div id="page_3">
+           
+
+            <table id="bookTable">
+                    <thead>
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Price</th>
+                            <th>Author Name</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+            </table>
+        </div>
+
+
+
+
+
+    </div>
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
